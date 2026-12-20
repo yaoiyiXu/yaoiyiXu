@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 264" width="960" height="264">
+<title>喜羊羊哦吼 · 去抖音看作品</title>
+<rect width="960" height="264" rx="22" fill="#16162c"/>
+<g transform="translate(562 5)" fill="#ff356b"><rect x='0' y='129' width='10' height='6' rx='5'/> <rect x='20' y='119' width='10' height='26' rx='5'/> <rect x='40' y='97' width='10' height='70' rx='5'/> <rect x='60' y='77' width='10' height='110' rx='5'/> <rect x='80' y='103' width='10' height='58' rx='5'/> <rect x='100' y='124' width='10' height='16' rx='5'/> <rect x='120' y='87' width='10' height='90' rx='5'/> <rect x='140' y='49' width='10' height='166' rx='5'/> <rect x='160' y='29' width='10' height='206' rx='5'/> <rect x='180' y='61' width='10' height='142' rx='5'/> <rect x='200' y='107' width='10' height='50' rx='5'/> <rect x='220' y='121' width='10' height='22' rx='5'/> <rect x='240' y='95' width='10' height='74' rx='5'/> <rect x='260' y='69' width='10' height='126' rx='5'/> <rect x='280' y='89' width='10' height='86' rx='5'/> <rect x='300' y='111' width='10' height='42' rx='5'/> <rect x='320' y='129' width='10' height='6' rx='5'/></g>
+<g transform="translate(556 0)" fill="#4fffe8"><rect x='0' y='129' width='10' height='6' rx='5'/> <rect x='20' y='119' width='10' height='26' rx='5'/> <rect x='40' y='97' width='10' height='70' rx='5'/> <rect x='60' y='77' width='10' height='110' rx='5'/> <rect x='80' y='103' width='10' height='58' rx='5'/> <rect x='100' y='124' width='10' height='16' rx='5'/> <rect x='120' y='87' width='10' height='90' rx='5'/> <rect x='140' y='49' width='10' height='166' rx='5'/> <rect x='160' y='29' width='10' height='206' rx='5'/> <rect x='180' y='61' width='10' height='142' rx='5'/> <rect x='200' y='107' width='10' height='50' rx='5'/> <rect x='220' y='121' width='10' height='22' rx='5'/> <rect x='240' y='95' width='10' height='74' rx='5'/> <rect x='260' y='69' width='10' height='126' rx='5'/> <rect x='280' y='89' width='10' height='86' rx='5'/> <rect x='300' y='111' width='10' height='42' rx='5'/> <rect x='320' y='129' width='10' height='6' rx='5'/></g>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="48" y="54" font-size="17" letter-spacing="4" fill="#66f7e6">YAOYIXU / CREATIVE CODE</text>
+<text x="44" y="128" fill="white" font-weight="bold" font-size="58">喜羊羊哦吼</text>
+<rect x="48" y="164" width="226" height="58" rx="29" fill="#fff"/>
+<path d="M74 183v20l16-10z" fill="#171829"/>
+<text x="101" y="201" font-size="21" font-weight="bold" fill="#171829">去抖音看作品</text>
+<path d="M237 200l14-14m-14 0h14v14" fill="none" stroke="#171829" stroke-width="2.5"/>
+</g></svg>
