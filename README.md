@@ -1,6 +1,6 @@
 [![喜羊羊哦吼 · 去抖音看作品](./banner.svg)](https://www.douyin.com/user/MS4wLjABAAAAhURjg-XXVRKmLj0B35ZicJx5SWlF4DdkgtCqsZKkts0)
 
-我用代码做动态视觉，也写一些自己拍照、用电脑时用得上的小工具。
+电脑爱好者，不会写代码，喜欢用AI，一直在学习，一直被超越。
 
 **[抖音](https://www.douyin.com/user/MS4wLjABAAAAhURjg-XXVRKmLj0B35ZicJx5SWlF4DdkgtCqsZKkts0)**　 /　 [全部 GitHub 项目](https://github.com/yaoiyiXu?tab=repositories)
 
